@@ -30,8 +30,8 @@ Atualmente, estou aprofundando meus conhecimentos em desenvolvimento Full Stack,
 |---|---|---|
 | **RH Desk** | Plataforma de apoio a processos de Recursos Humanos e banco de horas, com integração ao RHiD em planejamento. | Em desenvolvimento |
 | **OVERRIDE** | Meu portfólio e identidade profissional, com interface interativa e foco em projetos reais. | Em desenvolvimento |
-| **Fila-escola** | Aplicação para organização de filas, senhas e chamadas no atendimento escolar. | Em produção |
-| **Integração de acesso** | Integração local entre equipamentos de controle de acesso e sistemas escolares. | Em produção |
+| **Fila-escola** | Aplicação para organização de filas, senhas e chamadas no atendimento escolar. | Concluído |
+| **Integração de acesso** | Integração local entre equipamentos de controle de acesso e sistemas escolares. | Concluído |
 
 ## 03 / OUTROS PROJETOS
 
