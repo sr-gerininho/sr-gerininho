@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:08090D,48:172335,100:FF2345&text=JOSU%C3%89%20COSTA&fontColor=F3F5F8&fontSize=52&fontAlignY=40&desc=OVERRIDE%20%2F%2F%20SOFTWARE%20%26%20SYSTEMS&descAlignY=68&descSize=16&animation=fadeIn" width="100%" alt="Josué Costa — OVERRIDE" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;height=190&amp;color=0:08090D,48:172335,100:FF2345&amp;text=JOSU%C3%89%20COSTA&amp;fontColor=F3F5F8&amp;fontSize=52&amp;fontAlignY=40&amp;desc=OVERRIDE%20%2F%2F%20SOFTWARE%20%26amp;%20SYSTEMS&amp;descAlignY=68&amp;descSize=16&amp;animation=fadeIn" width="100%" alt="Josué Costa — OVERRIDE" />
 
 # JOSUÉ COSTA
 
@@ -76,8 +76,11 @@ Também exploro soluções e protótipos em diferentes áreas:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sr-gerininho&show_icons=true&hide_border=true&bg_color=08090D&title_color=FF2345&icon_color=AEB8C8&text_color=F3F5F8&rank_icon=github" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sr-gerininho&layout=compact&hide_border=true&bg_color=08090D&title_color=FF2345&text_color=F3F5F8" alt="Linguagens mais utilizadas" />
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sr-gerininho&amp;show_icons=true&amp;hide_border=true&amp;bg_color=08090D&amp;title_color=FF2345&amp;icon_color=AEB8C8&amp;text_color=F3F5F8&amp;rank_icon=github" alt="Estatísticas do GitHub" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sr-gerininho&amp;layout=compact&amp;hide_border=true&amp;bg_color=08090D&amp;title_color=FF2345&amp;text_color=F3F5F8" alt="Linguagens mais utilizadas" />
+</div>
 
 </div>
 
