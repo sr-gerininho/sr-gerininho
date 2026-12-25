@@ -76,13 +76,11 @@ Também exploro soluções e protótipos em diferentes áreas:
 
 <div align="center">
 
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sr-gerininho&amp;show_icons=true&amp;hide_border=true&amp;bg_color=08090D&amp;title_color=FF2345&amp;icon_color=AEB8C8&amp;text_color=F3F5F8&amp;rank_icon=github" alt="Estatísticas do GitHub" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sr-gerininho&amp;layout=compact&amp;hide_border=true&amp;bg_color=08090D&amp;title_color=FF2345&amp;text_color=F3F5F8" alt="Linguagens mais utilizadas" />
-</div>
+<img src="./github-metrics.svg" alt="Estatísticas e linguagens do GitHub" width="100%" />
 
 </div>
+
+<sub>Atualizado automaticamente pelo GitHub Actions.</sub>
 
 ## 06 / CONTATO
 
