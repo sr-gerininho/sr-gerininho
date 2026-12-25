@@ -39,7 +39,7 @@ Também exploro soluções e protótipos em diferentes áreas:
 
 - **Educação:** minijogos, quiz de matemática, sistema escolar/PEI e ferramentas de apoio pedagógico.
 - **Eventos:** sorteio com operação em duas telas e convites digitais interativos.
-- **Web & criação:** páginas institucionais, WordPress, cartões digitais e experiências web.
+- **Web &amp; criação:** páginas institucionais, WordPress, cartões digitais e experiências web.
 - **Automação:** bots de atendimento, organização de solicitações e integração entre ferramentas.
 
 > Os projetos possuem estágios diferentes — produção, desenvolvimento, protótipo ou conceito. A situação é indicada para não confundir experimentos com soluções concluídas.
